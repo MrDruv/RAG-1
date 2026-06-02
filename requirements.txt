@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+google-generativeai
+langchain-community
+langchain-text-splitters
+langchain-core
+chromadb
